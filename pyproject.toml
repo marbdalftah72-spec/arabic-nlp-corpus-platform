@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-nlp-corpus-platform"
+version = "1.0.0"
+description = "Arabic NLP corpus platform: normalization, tokenization, morphology, dialect, sentiment, NER, search, annotation, statistics, quality, export and persistence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Ammar Abdel Fattah"}]
+dependencies = []
+
+[project.scripts]
+arabic-nlp = "arabic_nlp.cli:main"
+
+[tool.setuptools]
+packages = ["arabic_nlp"]
