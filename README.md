@@ -36,7 +36,7 @@ No third-party dependencies: everything runs on a stock Python 3.9+.
 ## Quick start
 
 ```bash
-cd project13-arabic-nlp-corpus-platform
+cd arabic-nlp-corpus-platform
 python3 -m arabic_nlp demo
 python3 -m arabic_nlp analyze "القاهرة مدينة جميلة ومفيدة جدا"
 python3 -m arabic_nlp sentiment "هذا كتاب رائع وممتع"
